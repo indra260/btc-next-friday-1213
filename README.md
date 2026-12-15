@@ -1,43 +1,37 @@
-# Bitcoin Next Friday — $46,850 on Dec 18, One Dated Reason
+# Bitcoin Next Friday: One Number, One Reason
 
-[![make.fun](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c.svg)](https://make.fun/c/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
-[![rank](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/indra260/btc-next-friday-1213/rank.svg)](https://make.fun/c/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
-[![reward](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/indra260/btc-next-friday-1213/reward.svg)](https://make.fun/c/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
+![make.fun](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c.svg)
+![rank](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/indra260/btc-next-friday-1213/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/indra260/btc-next-friday-1213/reward.svg)
 
-One line, one exact Bitcoin USD number for Friday 18 December 2026,
-one concrete reason: the Bank of Japan decision that morning.
+One exact Bitcoin USD price call for Friday 18 December 2026 with the single
+reason behind it, written by a deterministic Python program to
+`/output/entry.txt`.
 
 ## The call
 
-> BTC $46,850 Friday Dec 18, down from $47,607 Sunday: the BoJ's
-> expected hike to 1.50% that morning unwinds yen-funded longs
-> into thin holiday books.
+BTC $45,240 Friday Dec 18: three hikes in two days (BoE, ECB, then BoJ 1.50%)
+keep leveraged longs trimming into year-end.
 
-## Why this number, why this reason
+## Why this number
 
-- The anchor is the verified tape: BTC traded near $47,607 on Sunday
-  13 Dec 2026, bouncing off Thursday's $45,649 low after the 10 Dec
-  slide from $50,432, with $48,000–48,900 overhead and the $46,700
-  shelf underneath. $46,850 sits just above that shelf — a modest,
-  checkable downside print, not a moonshot or a crash call.
-- The single reason is dated to the Friday itself: the BoJ decides on
-  18 Dec, a hike to 1.50% is widely expected, and yen-funded carry
-  longs unwind into pre-holiday books that are already thin, so
-  routine selling prints outsized downside.
-- Fourteen candidate lines (ETF flows, options-expiry pin, washed-out
-  squeeze, PPI, put positioning, funding drift, and more) were dueled
-  against the brief's rubric — exact dated number, one concrete
-  market reason, clarity at a glance, signal over hype — and this
-  line won because its catalyst lands on the Friday being priced.
+Bitcoin closed Sunday 13 December 2026 at $47,601, then fell about 4.3% on
+Monday to a $45,055 low, last trading near $45,691 on the morning of
+15 December. December is down roughly 21% and sentiment sits at extreme
+fear, so a capitulation print is possible but not the median path: the Bank
+of Japan hike to 1.50% expected on Friday 18 December is unanimous
+consensus and largely priced, and US spot bitcoin ETFs took in $571M over
+7-11 December, their first inflow week in seven. The pressure that remains
+is mechanical: the Bank of England and the ECB decide on Thursday
+17 December, the Bank of Japan follows on Friday, and leveraged longs
+funded in cheap yen keep trimming into thin year-end books. $45,240 is
+1.0% under spot, above Monday's low, and 5.0% under Sunday's close.
 
-## How it works
+## Run
 
-`main.py` (Python standard library only, fully deterministic, no
-network) writes the single line to `/output/entry.txt` and prints it.
-The line is asserted to sit inside the 1–160 character gate before
-anything is written.
+```bash
+python3 main.py
+cat /output/entry.txt
+```
 
-## About
-
-Built for the make.fun bounty "Bitcoin Next Friday: One Number, One
-Reason" by @naakent (GitHub indra260). MIT licensed; see `LICENSE`.
+No dependencies, no network, deterministic output. MIT licensed.
